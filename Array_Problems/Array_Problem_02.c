@@ -23,7 +23,7 @@ int main() {
 
   // Condition need to check if we find double or not
   if (N > 0) {
-    printf("Yes");
+    printf("True");
   } else {
     printf("No");
   }
